@@ -1,0 +1,18 @@
+DartDive
+Copyright (c) 2026 Mizanora. All rights reserved.
+
+You may download DartDive and use it free of charge, at home and at work.
+
+You may not sell it, rent it out, publish it under another name, offer it for
+download somewhere else, change it, or take the program apart to get its code,
+unless the law gives you that right or Mizanora has agreed in writing.
+
+The name DartDive, the pointer with the eyes and its cloud belong to Mizanora.
+
+DartDive uses the work of others. Their licences are in the file
+THIRD-PARTY-LICENCES.txt inside the download, and they come first for those
+parts.
+
+DartDive is given "as is", without any promise that it is free of faults or
+fits a certain purpose. It uses an AI, and an AI makes mistakes. As far as the
+law allows, Mizanora is not liable for damage that comes from using it.
