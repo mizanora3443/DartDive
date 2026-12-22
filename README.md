@@ -8,7 +8,7 @@ DartDive is a small, friendly pointer that floats on your Windows screen and loo
 
 **It runs on your own AI:** your ChatGPT or Claude plan, a free one, or one on your own PC. [See how to connect it](#you-control-it-with-your-own-ai).
 
-**[Download DartDive for Windows](https://github.com/mizanora3443/DartDive/releases/latest/download/DartDive.zip)** (77 MB, free)
+**[Download DartDive for Windows](https://github.com/mizanora3443/DartDive/releases/latest/download/DartDive.zip)** (86 MB, free)
 
 ![DartDive at work](pictures/dartdive.png)
 
@@ -17,6 +17,7 @@ DartDive is a small, friendly pointer that floats on your Windows screen and loo
 - **Does the job.** "opn notepad n write a shopping list", "is my bluetooth on", "put the volume at 30".
 - **Shows you where.** "Show me where I change the wallpaper" puts a ring around the right place and lets you click.
 - **Writes on your screen.** "Teach me how to send a mail here" puts short numbered notes beside the right boxes, with arrows, on the free places where they cover nothing. When you have done a step, its note gets a tick and the next arrow shows the way.
+- **Reads the whole document.** "Read this PDF and tell me how often they mention pumps." It reads all of the PDF, page or letter in front of you, also the parts you don't see, scrolls when it has to, and counts words itself instead of letting the AI guess.
 - **Watches along.** "Watch my screen and correct my English." It looks only when something changed and speaks up only when it can help.
 - **Asks first.** Before anything is sent, deleted, bought or changed in an account, you get a card with two buttons. That check runs on your PC and can't be turned off. It knows the buttons in English, Arabic, Kurdish, Spanish, French, German, Turkish and Persian.
 - **Tidies your files.** "Sort my downloads by month", "find the PDF about my exam". It asks before it moves anything, and "undo" puts it all back.
@@ -69,6 +70,7 @@ DartDive is not made by, or connected to, any of these companies.
 1. Download [DartDive.zip](https://github.com/mizanora3443/DartDive/releases/latest/download/DartDive.zip) and unpack it anywhere, for example in Documents.
 2. Open `DartDive.exe`. Windows may show "Windows protected your PC", because the program is new and not signed. Choose *More info*, then *Run anyway*.
 3. The first time, the settings open by themselves on the part that glows. Connect your AI there, as described above.
+4. From then on you find DartDive among your apps in the Start menu.
 
 Needs Windows 11 or 10 (64-bit); it was made and tested on Windows 11. Talking needs a one-time 460 MB download; DartDive asks before it starts.
 
@@ -86,17 +88,19 @@ Needs Windows 11 or 10 (64-bit); it was made and tested on Windows 11. Talking n
 
 Settings, **Look**: six colours, the size, dark or light glass and how much shows through it, the font (Windows, Aptos if it is on your PC, a serif like Claude's or a clean one like ChatGPT's), and what is around the dart. It can rest in a soft circle of cloud, fly on the spot with the air rushing past, do both, or stay plain. **Cloud and flying** in the right-click menu turns it off and on.
 
+**Making a video?** DartDive hides itself from screen recordings and shared screens. Turn on **Show me in recordings** under Look, and everyone can see it.
+
 ![DartDive resting in its cloud, and flying](pictures/motion.webp)
 
 ## Your privacy
 
 - Your voice is understood on your PC and is never uploaded.
-- While a job runs, the text of the window in front goes to the brain you chose, with a picture of it if that brain can see. DartDive asks before it reads a window that looks private, such as a bank. For file jobs it also gets the names of the files, and the text of a file only when DartDive reads it for you.
+- While a job runs, the text of the window in front goes to the brain you chose, with a picture of it if that brain can see. DartDive asks before it reads a window that looks private, such as a bank. For file jobs it also gets the names of the files, and the text of a file only when DartDive reads it for you. When you ask about a whole document, all of its text goes there, not only what you see.
 - Keys are encrypted on your PC. DartDive has no server of its own and collects nothing.
 - What you asked and what DartDive answered is under Settings, **History**, only while DartDive runs. It is never saved, *Forget all* clears it at once, and you can turn it off under **How it behaves**.
 - Things you ask it to remember ("remember that my sister is called Sara") stay in a file on your PC and go to your brain with your requests. Remove them under Settings, **How it behaves**.
 - Also kept on your PC: a list of the files it moved, so that "undo" works, and a fault log with times and errors, not with what you asked.
-- Settings are in `%LOCALAPPDATA%\DartDive`. Delete that folder and the program folder, and DartDive is gone.
+- To remove DartDive, turn off *Show in the Start menu* under Settings, **Using it**, then delete the program folder and `%LOCALAPPDATA%\DartDive`, where the settings are.
 
 ## If something doesn't work
 
