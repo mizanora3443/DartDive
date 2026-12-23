@@ -58,7 +58,7 @@ https://github.com/user-attachments/assets/1088ef3b-1b70-413a-b509-f15c37c728b6
 
 **Connect it, step by step**
 
-Right-click DartDive, choose **Settings**, then **AI**, and pick one:
+The first time, the settings open by themselves and lead you through three steps: choose your AI, connect it, try it. Later, right-click DartDive, choose **Settings**, then **AI**, and pick one:
 
 - **ChatGPT plan.** Install Codex from OpenAI. In DartDive choose *My ChatGPT plan* and press *Sign in*. You sign in with OpenAI itself; DartDive never sees your password.
 - **Claude plan.** Install Claude Code from claude.com. In DartDive choose *My Claude plan* and press *Sign in*. You sign in with Anthropic itself.
@@ -66,7 +66,7 @@ Right-click DartDive, choose **Settings**, then **AI**, and pick one:
 - **AI on this PC.** Install Ollama from ollama.com and download a model with it. In DartDive choose that model.
 - **Your own key.** Choose the service, paste your key, press *Save key* and choose a model.
 
-Then press **Test this brain**. DartDive shows it a picture and gives it a small job, and tells you whether it sees and whether it knows how to work your PC. Now close the settings, click DartDive and type what you want.
+Then press **Test it** (later: **Test this brain**). DartDive shows it a picture and gives it a small job, and tells you whether it sees and whether it knows how to work your PC. Now close the settings, click DartDive and type what you want.
 
 DartDive is not made by, or connected to, any of these companies.
 
@@ -76,6 +76,8 @@ DartDive is not made by, or connected to, any of these companies.
 2. Open `DartDive.exe`. Windows may show "Windows protected your PC", because the program is new and not signed. Choose *More info*, then *Run anyway*.
 3. The first time, the settings open by themselves on the part that glows. Connect your AI there, as described above.
 4. From then on you find DartDive among your apps in the Start menu.
+
+DartDive keeps itself up to date: from version 1.4 on it gets new versions by itself, checks that they really come from us, and changes over when you don't use the PC. If a new version doesn't work, the one before it comes back.
 
 Needs Windows 11 or 10 (64-bit); it was made and tested on Windows 11. Talking needs a one-time 460 MB download; DartDive asks before it starts.
 
@@ -104,6 +106,7 @@ Settings, **Look**: six colours, the size, dark or light glass and how much show
 - Your own AI also gets the titles of your other open windows, so that DartDive can find the right one. Titles that look private are left out, and the free AI doesn't get them.
 - With a Claude plan, DartDive can search the web when it doesn't know something. The search question then goes out through your plan.
 - Keys are encrypted on your PC. DartDive has no server of its own and collects nothing.
+- Once a day DartDive asks this page for the newest version number, and downloads a new version (about 90 MB) when there is one. GitHub sees your internet address, as with every visit; nothing about you is sent. Turn it off under Settings, **About**, *Update by itself*.
 - What you asked and what DartDive answered is under Settings, **History**, only while DartDive runs. It is never saved, *Forget all* clears it at once, and you can turn it off under **How it behaves**.
 - Things you ask it to remember ("remember that my sister is called Sara") stay in a file on your PC and go to your brain with your requests. Remove them under Settings, **How it behaves**.
 - Also kept on your PC: a list of the files it moved, so that "undo" works, and a fault log with times and errors, not with what you asked.
