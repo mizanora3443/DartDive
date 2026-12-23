@@ -20,6 +20,9 @@ https://github.com/user-attachments/assets/1088ef3b-1b70-413a-b509-f15c37c728b6
 - **Shows you where.** "Show me where I change the wallpaper" puts a ring around the right place and lets you click.
 - **Writes on your screen.** "Teach me how to send a mail here" puts short numbered notes beside the right boxes, with arrows, on the free places where they cover nothing. When you have done a step, its note gets a tick and the next arrow shows the way.
 - **Reads the whole document.** "Read this PDF and tell me how often they mention pumps." It reads all of the PDF, page or letter in front of you, also the parts you don't see, scrolls when it has to, and counts words itself instead of letting the AI guess.
+- **Answers questions from long documents.** Give it PDFs with hundreds of pages and a list of questions. It reads everything, answers from the text and can click the choices in a form or practice test. It never hands anything in by itself. This is made for a Claude or ChatGPT plan.
+- **Marks words in a PDF.** "Highlight the word pump everywhere in this PDF." It marks them with the mouse, page by page to the end. Tried in Nitro PDF.
+- **Shows its keys.** When it uses the keyboard instead of the mouse, a small strip at the bottom edge shows which keys and what for.
 - **Watches along.** "Watch my screen and correct my English." It looks only when something changed and speaks up only when it can help.
 - **Asks first.** Before anything is sent, deleted, bought or changed in an account, you get a card with two buttons. That check runs on your PC and can't be turned off. It knows the buttons in English, Arabic, Kurdish, Spanish, French, German, Turkish and Persian.
 - **Tidies your files.** "Sort my downloads by month", "find the PDF about my exam". It asks before it moves anything, and "undo" puts it all back.
@@ -97,7 +100,9 @@ Settings, **Look**: six colours, the size, dark or light glass and how much show
 ## Your privacy
 
 - Your voice is understood on your PC and is never uploaded.
-- While a job runs, the text of the window in front goes to the brain you chose, with a picture of it if that brain can see. DartDive asks before it reads a window that looks private, such as a bank. For file jobs it also gets the names of the files, and the text of a file only when DartDive reads it for you. When you ask about a whole document, all of its text goes there, not only what you see.
+- While a job runs, the text of the window in front goes to the brain you chose, with a picture of it if that brain can see. DartDive asks before it reads a window that looks private, such as a bank. For file jobs it also gets the names of the files, and the text of a file only when DartDive reads it for you. When you ask about a whole document, its text goes there too, not only what you see.
+- Your own AI also gets the titles of your other open windows, so that DartDive can find the right one. Titles that look private are left out, and the free AI doesn't get them.
+- With a Claude plan, DartDive can search the web when it doesn't know something. The search question then goes out through your plan.
 - Keys are encrypted on your PC. DartDive has no server of its own and collects nothing.
 - What you asked and what DartDive answered is under Settings, **History**, only while DartDive runs. It is never saved, *Forget all* clears it at once, and you can turn it off under **How it behaves**.
 - Things you ask it to remember ("remember that my sister is called Sara") stay in a file on your PC and go to your brain with your requests. Remove them under Settings, **How it behaves**.
@@ -107,6 +112,8 @@ Settings, **Look**: six colours, the size, dark or light glass and how much show
 ## If something doesn't work
 
 Open Settings, **About**, and press **Check now**. DartDive looks at its brain, the microphone, the text reader, the voice part and the internet, and says in plain words what is missing.
+
+Still stuck, or do you have an idea? Press **Send feedback** on the same page. It opens our GitHub page, where you write it yourself. Everyone can read it, so leave out private things.
 
 ## Good to know
 
