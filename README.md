@@ -6,7 +6,7 @@
 
 DartDive is a small, friendly pointer that floats on your Windows screen and looks at what it is doing. Ask in your own words, with spelling mistakes and all, and it opens the apps, clicks the buttons and writes the text while you watch.
 
-https://github.com/user-attachments/assets/1088ef3b-1b70-413a-b509-f15c37c728b6
+https://github.com/user-attachments/assets/d7b52e90-f835-44d2-979b-7dd4e0131320
 
 **It runs on your own AI:** your ChatGPT or Claude plan, a free one, or one on your own PC. [See how to connect it](#you-control-it-with-your-own-ai).
 
