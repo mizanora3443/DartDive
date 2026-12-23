@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/1088ef3b-1b70-413a-b509-f15c37c728b6
 
 **It runs on your own AI:** your ChatGPT or Claude plan, a free one, or one on your own PC. [See how to connect it](#you-control-it-with-your-own-ai).
 
-**[Download DartDive for Windows](https://github.com/mizanora3443/DartDive/releases/latest/download/DartDive.zip)** (86 MB, free)
+**[Download DartDive for Windows](https://github.com/mizanora3443/DartDive/releases/latest/download/DartDive.zip)** (87 MB, free)
 
 ![DartDive at work](pictures/dartdive.png)
 
@@ -23,6 +23,8 @@ https://github.com/user-attachments/assets/1088ef3b-1b70-413a-b509-f15c37c728b6
 - **Answers questions from long documents.** Give it PDFs with hundreds of pages and a list of questions. It reads everything, answers from the text and can click the choices in a form or practice test. It never hands anything in by itself. This is made for a Claude or ChatGPT plan.
 - **Marks words in a PDF.** "Highlight the word pump everywhere in this PDF." It marks them with the mouse, page by page to the end. Tried in Nitro PDF.
 - **Shows its keys.** When it uses the keyboard instead of the mouse, a small strip at the bottom edge shows which keys and what for.
+- **Understands your screen at once, if you want.** Turn on *Understand my screen at once* under Settings, **Watching**, and DartDive looks at the window in front when you start it, says what it sees and suggests what to do.
+- **Works sums out exactly.** "Multiply 9,568,214 by 3,093,062" is calculated on your PC, not guessed by the AI.
 - **Watches along.** "Watch my screen and correct my English." It looks only when something changed and speaks up only when it can help.
 - **Asks first.** Before anything is sent, deleted, bought or changed in an account, you get a card with two buttons. That check runs on your PC and can't be turned off. It knows the buttons in English, Arabic, Kurdish, Spanish, French, German, Turkish and Persian.
 - **Tidies your files.** "Sort my downloads by month", "find the PDF about my exam". It asks before it moves anything, and "undo" puts it all back.
@@ -86,9 +88,9 @@ Needs Windows 11 or 10 (64-bit); it was made and tested on Windows 11. Talking n
 | To | Do this |
 |---|---|
 | Type | Click the dark pill, or press Ctrl+Alt+T |
-| Talk | Click DartDive’s face, or press Ctrl+Alt+G. It listens to all your microphones and uses the one that hears you |
+| Talk | Click DartDive’s face, or press Ctrl+Alt+G. It listens to all your microphones, uses the one that hears you, and shows the words it heard |
 | Take its notes away | Click a note, press Esc, or say "clear the screen" |
-| Stop | The round button, Esc twice, or push the mouse into the top-left corner |
+| Stop, and turn the microphone off | The round button, Esc twice, or push the mouse into the top-left corner |
 | Take over | Just use your mouse. DartDive waits, looks again and carries on |
 
 ## Make it yours
@@ -101,7 +103,8 @@ Settings, **Look**: six colours, the size, dark or light glass and how much show
 
 ## Your privacy
 
-- Your voice is understood on your PC and is never uploaded.
+- Your voice is understood on your PC and is never uploaded. The only exception is **Live talk** (Settings, **Watching**), which you open yourself and which needs your own OpenAI key: while you use it, your voice and everything on the screen you share go to OpenAI.
+- *Understand my screen at once* is off until you turn it on. Then a picture of the window in front goes to the brain you chose when you start DartDive, open its bar or begin to talk, before you ask for anything. Windows that look private are skipped.
 - While a job runs, the text of the window in front goes to the brain you chose, with a picture of it if that brain can see. DartDive asks before it reads a window that looks private, such as a bank. For file jobs it also gets the names of the files, and the text of a file only when DartDive reads it for you. When you ask about a whole document, its text goes there too, not only what you see.
 - Your own AI also gets the titles of your other open windows, so that DartDive can find the right one. Titles that look private are left out, and the free AI doesn't get them.
 - With a Claude plan, DartDive can search the web when it doesn't know something. The search question then goes out through your plan.
