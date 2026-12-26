@@ -25,7 +25,9 @@ https://github.com/user-attachments/assets/d7b52e90-f835-44d2-979b-7dd4e0131320
 - **Shows its keys.** When it uses the keyboard instead of the mouse, a small strip at the bottom edge shows which keys and what for.
 - **Understands your screen at once, if you want.** Turn on *Understand my screen at once* under Settings, **Watching**, and DartDive looks at the window in front when you start it, says what it sees and suggests what to do.
 - **Works sums out exactly.** "Multiply 9,568,214 by 3,093,062" is calculated on your PC, not guessed by the AI.
-- **Watches along.** "Watch my screen and correct my English." It looks only when something changed and speaks up only when it can help.
+- **Watches along, and follows your orders.** "Watch my screen and correct my English." "Tell me only when the download finishes." Say more at any time, such as "answer shorter" or "now only the prices". It can also do something at the moment you name: "when the backup is finished, open Notepad". It looks only when something changed.
+- **Understands follow-ups.** "Now the same for Friday", "no, the other one", "continue". You can correct it while it works.
+- **Carries on if an AI fails.** If your AI stops in the middle of a job, DartDive tries another one you have connected and finishes, without doing a step twice.
 - **Asks first.** Before anything is sent, deleted, bought or changed in an account, you get a card with two buttons. That check runs on your PC and can't be turned off. It knows the buttons in English, Arabic, Kurdish, Spanish, French, German, Turkish and Persian.
 - **Tidies your files.** "Sort my downloads by month", "find the PDF about my exam". It asks before it moves anything, and "undo" puts it all back.
 - **Prepares mail.** It opens a filled-in draft in Gmail or Outlook. Nothing is sent without your yes.
@@ -106,7 +108,7 @@ Settings, **Look**: six colours, the size, dark or light glass and how much show
 - Your voice is understood on your PC and is never uploaded. The only exception is **Live talk** (Settings, **Watching**), which you open yourself and which needs your own OpenAI key: while you use it, your voice and everything on the screen you share go to OpenAI.
 - *Understand my screen at once* is off until you turn it on. Then a picture of the window in front goes to the brain you chose when you start DartDive, open its bar or begin to talk, before you ask for anything. Windows that look private are skipped.
 - While a job runs, the text of the window in front goes to the brain you chose, with a picture of it if that brain can see. DartDive asks before it reads a window that looks private, such as a bank. For file jobs it also gets the names of the files, and the text of a file only when DartDive reads it for you. When you ask about a whole document, its text goes there too, not only what you see.
-- Your own AI also gets the titles of your other open windows, so that DartDive can find the right one. Titles that look private are left out, and the free AI doesn't get them.
+- Your own AI also gets the titles of your other open windows and the names of the programs on your PC, so that DartDive can find the right one. Titles that look private are left out. The free AI gets neither, nor the steps of earlier jobs.
 - With a Claude plan, DartDive can search the web when it doesn't know something. The search question then goes out through your plan.
 - Keys are encrypted on your PC. DartDive has no server of its own and collects nothing.
 - Once a day DartDive asks this page for the newest version number, and downloads a new version (about 90 MB) when there is one. GitHub sees your internet address, as with every visit; nothing about you is sent. Turn it off under Settings, **About**, *Update by itself*.
