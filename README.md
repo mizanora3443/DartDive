@@ -99,7 +99,7 @@ Needs Windows 11 or 10 (64-bit); it was made and tested on Windows 11. Talking n
 
 Settings, **Look**: six colours, the size, dark or light glass and how much shows through it, the font (Windows, Aptos if it is on your PC, a serif like Claude's or a clean one like ChatGPT's), and what is around the dart. It can rest in a soft circle of cloud, fly on the spot with the air rushing past, do both, or stay plain. **Cloud and flying** in the right-click menu turns it off and on.
 
-**Making a video?** DartDive hides itself from screen recordings and shared screens. Turn on **Show me in recordings** under Look, and everyone can see it.
+**Making a video?** DartDive hides itself from screen recordings and shared screens. Turn on **Let recordings and other assistants see me** under Look, and recordings, shared screens and other screen assistants can see it.
 
 ![DartDive resting in its cloud, and flying](pictures/motion.webp)
 
